@@ -24,3 +24,7 @@ python src/kobo_push.py --asset-uid <uid> --limit 1
 ```
 
 Indicator definitions follow the WFP Indicator Compendium (FCS), WFP VAM guidance (rCSI) and Sphere water supply standard 1.
+
+## Dashboard
+
+Live Power BI dashboard (simulated data): https://app.powerbi.com/view?r=eyJrIjoiYTBiMGNjZGUtYmUzMS00MzFmLWI5MWYtNzlhYjk2YWExNzVjIiwidCI6ImQ0MWZkYWIxLTdlMTUtNGNmZC1iNWZhLTcyMDBlNTRkZWI2YiJ9
